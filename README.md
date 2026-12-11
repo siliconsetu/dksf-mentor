@@ -12,3 +12,4 @@ This will be the readme for initial assignments
 - HARINI M G 
 - GOWTHAM S
 - DHIRAJ J S
+- Manojit Das
