@@ -1,0 +1,5 @@
+`verilator_config
+// DKSF Week 2 - the chip's only lint waiver, as in the kit and the VP. Do not edit.
+// The frozen rv32i_pkg.sv holds the types of the whole core; each block uses only its own, so the rest
+// are reported as unused parameters. Your own files get no waivers.
+lint_off -rule UNUSEDPARAM -file "*rv32i_pkg.sv"

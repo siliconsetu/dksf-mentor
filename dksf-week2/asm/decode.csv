@@ -1,0 +1,20 @@
+# A2: decode the ten instructions of sum10 (asm/sum10.lst) by hand, from the 32-bit word alone.
+# One row per instruction. Write "-" for a field the format does not have.
+#   format  R, I, S, B, U or J
+#   opcode, funct3, funct7  in binary, as in the RISC-V tables (7, 3 and 7 digits)
+#   rd, rs1, rs2  as x numbers (x5); ABI names such as t0 are accepted too
+#   imm  the immediate's value in decimal, as imm_gen outputs it: sign-extended, with B and J
+#        offsets in bytes and the U immediate already shifted left by 12
+# The example row is not graded. Keep the header line and the order of the columns.
+word,format,opcode,rd,rs1,rs2,funct3,funct7,imm
+example,R,0110011,x10,x11,x12,000,0100000,-
+00000293,,,,,,,,
+00100313,,,,,,,,
+00b00393,,,,,,,,
+006282b3,,,,,,,,
+00130313,,,,,,,,
+fe734ce3,,,,,,,,
+10000e37,,,,,,,,
+005e2223,,,,,,,,
+004e2e83,,,,,,,,
+0000006f,,,,,,,,
