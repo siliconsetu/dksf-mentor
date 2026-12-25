@@ -374,6 +374,7 @@ shell from Step 1.
 
 ```sh
 # 1. Go to the VP repository and set it up. The VP has its own environment, kalam-vp.
+# clone vp  repo or git pull to sync latest files
 cd igny-kalam-soc-vp
 igny init
 export CRUCIBLE_ENV=kalam-vp
