@@ -1,0 +1,4 @@
+`verilator_config
+// The chip waives exactly one warning, for its package only (lib/kalam/lint_waivers.vlt).
+// The examples do the same for ex_pkg.sv. Never waive a warning in your own blocks.
+lint_off -rule UNUSEDPARAM -file "*ex_pkg.sv"
